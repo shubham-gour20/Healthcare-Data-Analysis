@@ -7,7 +7,10 @@ This project involves the analysis of healthcare data using MySQL Workbench. The
 
 DATASET
 <div align="center">
+  •	Patients: Contains information about the patients, including demographic details.
+•	Doctors: Details of doctors, their specialties, and experience.
+•	Appointments: Information regarding appointments scheduled between patients and doctors.
+•	Billing: Records of the billing transactions, including payment methods, charges, and status.
+•	Prescriptions: Details of prescriptions written by doctors, including the medications prescribed and dosages.
 </div>
--patients
--doctors
--appointments
+
